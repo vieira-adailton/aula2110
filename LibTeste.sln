@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibTeste", "LibTeste\LibTeste.csproj", "{6BB95A86-1C6D-4187-8830-EABBF52C83A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TesteSistema", "TesteSistema\TesteSistema.csproj", "{A28382FF-363F-4394-A765-D681B0E89B81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BB95A86-1C6D-4187-8830-EABBF52C83A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BB95A86-1C6D-4187-8830-EABBF52C83A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BB95A86-1C6D-4187-8830-EABBF52C83A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BB95A86-1C6D-4187-8830-EABBF52C83A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A28382FF-363F-4394-A765-D681B0E89B81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A28382FF-363F-4394-A765-D681B0E89B81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A28382FF-363F-4394-A765-D681B0E89B81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A28382FF-363F-4394-A765-D681B0E89B81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6EE2F6D5-9980-4537-B142-D52CBCBDD7D9}
+	EndGlobalSection
+EndGlobal

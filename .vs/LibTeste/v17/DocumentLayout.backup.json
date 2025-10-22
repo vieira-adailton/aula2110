@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|c:\\users\\lab1065\\desktop\\nova pasta\\libteste\\libteste\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|solutionrelative:libteste\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|c:\\users\\lab1065\\desktop\\nova pasta\\libteste\\libteste\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|solutionrelative:libteste\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|c:\\users\\lab1065\\desktop\\nova pasta\\libteste\\libteste\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|solutionrelative:libteste\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A28382FF-363F-4394-A765-D681B0E89B81}|TesteSistema\\TesteSistema.csproj|c:\\users\\lab1065\\desktop\\nova pasta\\libteste\\testesistema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A28382FF-363F-4394-A765-D681B0E89B81}|TesteSistema\\TesteSistema.csproj|solutionrelative:testesistema\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|c:\\users\\lab1065\\desktop\\nova pasta\\libteste\\libteste\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB95A86-1C6D-4187-8830-EABBF52C83A4}|LibTeste\\LibTeste.csproj|solutionrelative:libteste\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\TesteSistema\\Program.cs",
+              "RelativeDocumentMoniker": "TesteSistema\\Program.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\TesteSistema\\Program.cs",
+              "RelativeToolTip": "TesteSistema\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T23:15:55.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Funcionario.cs",
+              "RelativeDocumentMoniker": "LibTeste\\Funcionario.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Funcionario.cs",
+              "RelativeToolTip": "LibTeste\\Funcionario.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T00:25:08.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Aluno.cs",
+              "RelativeDocumentMoniker": "LibTeste\\Aluno.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Aluno.cs",
+              "RelativeToolTip": "LibTeste\\Aluno.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T23:34:06.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Pessoa.cs",
+              "RelativeDocumentMoniker": "LibTeste\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Pessoa.cs",
+              "RelativeToolTip": "LibTeste\\Pessoa.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T22:46:41.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "LibTeste\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lab1065\\Desktop\\Nova pasta\\LibTeste\\LibTeste\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "LibTeste\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T23:28:38.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

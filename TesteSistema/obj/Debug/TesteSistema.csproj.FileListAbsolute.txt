@@ -1,0 +1,11 @@
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\bin\Debug\TesteSistema.exe.config
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\bin\Debug\TesteSistema.exe
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\bin\Debug\TesteSistema.pdb
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\bin\Debug\LibTeste.dll
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\bin\Debug\LibTeste.pdb
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSistema.csproj.AssemblyReference.cache
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSistema.csproj.CoreCompileInputs.cache
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSis.B911633E.Up2Date
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSistema.exe
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSistema.pdb
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\TesteSistema\obj\Debug\TesteSistema.exe.config

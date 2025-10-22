@@ -1,0 +1,6 @@
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\bin\Debug\LibTeste.dll
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\bin\Debug\LibTeste.pdb
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\obj\Debug\LibTeste.csproj.AssemblyReference.cache
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\obj\Debug\LibTeste.csproj.CoreCompileInputs.cache
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\obj\Debug\LibTeste.dll
+C:\Users\lab1065\Desktop\Nova pasta\LibTeste\LibTeste\obj\Debug\LibTeste.pdb
